@@ -1,5 +1,9 @@
 # 🎓 Oracle University DB (Users, Privileges, Triggers, Procedures)
 
+<p><img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&labelColor=2b2b2b&logo=oracle&logoColor=white" alt="Oracle">
+<img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square&labelColor=2b2b2b" alt="PL%2FSQL">
+<img src="https://img.shields.io/badge/Database-0b7285?style=flat-square&labelColor=2b2b2b" alt="Database"></p>
+
 A complete **Oracle XE / SQL*Plus** lab project that demonstrates:
 
 - Multi-user setup (**SYS / MANAGER / USER1 / USER2**)
